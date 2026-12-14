@@ -37,3 +37,12 @@ The model was trained on an ASL alphabet image dataset containing 26 classes (Aâ
 
 ## Limitations
 This project recognises static alphabet gestures. It does not translate complete sign language sentences or recognise dynamic signs.
+
+## Screenshots
+
+### Live Prediction Examples
+
+![Prediction 1](Screenshot%202026-12-14%20180728.png)
+![Prediction 2](Screenshot%202026-12-14%20180803.png)
+![Prediction 3](Screenshot%202026-12-14%20180827.png)
+![Prediction 4](Screenshot%202026-12-14%20180953.png)
